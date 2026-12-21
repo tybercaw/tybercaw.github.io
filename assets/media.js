@@ -250,6 +250,12 @@ const PROJECT_MEDIA = {
     "caption": "LTspice schematic documenting the analog sensor, PD controller and current driver."
   },
   {
+    "src": "media/levitation/stable-levitation.mp4",
+    "poster": "media/levitation/stable-levitation-poster.jpg",
+    "alt": "Stable Levitation",
+    "caption": "Stable Levitation \u2014 the bearing remains suspended beneath the electromagnet."
+  },
+  {
     "src": "media/levitation/early-test.mp4",
     "poster": "media/levitation/early-test-poster.jpg",
     "alt": "Early levitation test showing the bearing fluctuating in height. I later disconnected the multimeter and ran direct supply and ground wires to the components to fix the issue.",
